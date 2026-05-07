@@ -1,0 +1,7 @@
+com\marketplace\booking\repository\BookingRepository.class
+com\marketplace\booking\messaging\BookingRequestListener.class
+com\marketplace\booking\entity\Booking.class
+com\marketplace\booking\config\RabbitMQConfig.class
+com\marketplace\booking\service\BookingService.class
+com\marketplace\booking\BookingApplication.class
+com\marketplace\booking\controller\BookingController.class

@@ -1,0 +1,13 @@
+<!-- This file is for reference only. The actual datasource is configured in WildFly standalone.xml -->
+<!-- Add the following datasource to your WildFly standalone.xml under <datasources>:
+
+<datasource jndi-name="java:jboss/datasources/UserDS" pool-name="UserDS" enabled="true">
+    <connection-url>jdbc:h2:~/userdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE</connection-url>
+    <driver>h2</driver>
+    <security>
+        <user-name>sa</user-name>
+        <password>sa</password>
+    </security>
+</datasource>
+
+-->
