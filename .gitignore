@@ -1,0 +1,10 @@
+# Ignore build/output directories
+**/target/
+
+# Ignore local tool installations
+tools/
+
+# Ignore IDE files
+*.log
+*.class
+*.jar

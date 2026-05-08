@@ -1,6 +1,6 @@
 package com.marketplace.notification.entity;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity

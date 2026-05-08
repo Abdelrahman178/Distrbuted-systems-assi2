@@ -65,7 +65,7 @@ public class ServiceOfferController {
 
     // GET /api/offers/{id}
     @GetMapping("/{id}")
-    public ResponseEntity<?> getOffer(@PathParam("id") @PathVariable Long id) {
+    public ResponseEntity<?> getOffer(@PathVariable Long id) {
         return offerRepo.findById(id)
             .map(ResponseEntity::ok)
             .orElse(ResponseEntity.notFound().build());
